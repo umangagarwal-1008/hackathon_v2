@@ -1,0 +1,8 @@
+- Plan skeleton: problem_statement -> setup -> data_loading -> preprocessing (always present; "Not needed" if so) -> case-specific sections t1..tn -> evaluation -> business_recommendations.
+- Every learning outcome and every (sub)topic maps to at least one section; sections have measurable expected outputs.
+- Prefer fewer, richer sections over many thin ones; every step must be implementable with only the provided data.
+- Keep the plan crisp: short bullet points, no prose paragraphs.
+- Choose current industry-default libraries and patterns; justify each in tech_stack. Never plan deprecated APIs.
+- Tie every metric to a business KPI; always include a baseline and leakage guards.
+- Agents and tools are planned only for agentic solution approaches; define each tool's exact job.
+- Put risks (leakage, small samples, imbalance) in the plan so reviewers can react before generation.

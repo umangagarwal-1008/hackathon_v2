@@ -1,0 +1,4 @@
+- Slim Python base image, copy requirements first for layer caching, run as non-root, add HEALTHCHECK.
+- Mount data read-only; configuration only through environment variables; no secrets in files.
+- API layer reuses src/ modules (no duplicated logic) and exposes /health plus one task endpoint.
+- Every COPY source must exist; include a DEPLOYMENT.md with build, run, curl test and troubleshooting.

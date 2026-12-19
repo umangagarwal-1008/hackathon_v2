@@ -1,0 +1,4 @@
+- Importable workflow JSON: unique node names, every node has id/name/type/typeVersion/position/parameters.
+- connections: {"<source name>": {"main": [[{"node": "<target>", "type": "main", "index": 0}]]}} - targets must exist.
+- Flow: trigger -> HTTP Request / Execute Command -> IF on result -> notification -> logging.
+- Use $env placeholders for URLs/keys, never real credentials; add a Sticky Note describing the workflow.

@@ -1,0 +1,40 @@
+# Starter list of obsolete libraries / APIs. EDIT FREELY - the plan validator reads this file on every run.
+# A plan that uses any `pattern` (regex, case-insensitive) in its sections, tech_stack or data_access
+# fails the deterministic check with the `reason` and the suggested `use`.
+# A tech_stack entry's "rejected_alternative" is NOT scanned, so a plan may say what it avoids.
+- pattern: '\bDataFrame\.append\b|\bpandas\.append\b|\bdf\.append\('
+  reason: DataFrame.append was removed in pandas 2.0
+  use: pd.concat
+- pattern: '\bsklearn\.externals\b'
+  reason: sklearn.externals was removed
+  use: joblib
+- pattern: '\bload_boston\b'
+  reason: load_boston was removed from scikit-learn
+  use: the provided dataset
+- pattern: '\bsklearn\.cross_validation\b|\bsklearn\.grid_search\b|\bsklearn\.learning_curve\b'
+  reason: removed scikit-learn modules
+  use: sklearn.model_selection
+- pattern: '\bopenai\.ChatCompletion\b|\bopenai\.Completion\b|openai==0\.'
+  reason: pre-1.0 OpenAI SDK interface
+  use: the current openai client (client.chat.completions / responses)
+- pattern: '\bLLMChain\b|\binitialize_agent\b|\bAgentExecutor\b|\bConversationChain\b|\bload_qa_chain\b'
+  reason: legacy LangChain chains/agents, deprecated
+  use: LangGraph (or LCEL runnables) for agents and workflows
+- pattern: '\btf\.Session\b|\btf\.placeholder\b|tensorflow\.contrib|\btensorflow ?1\b'
+  reason: TensorFlow 1.x API
+  use: TensorFlow 2 / Keras 3 or PyTorch
+- pattern: '\bpandas[_-]profiling\b'
+  reason: renamed
+  use: ydata-profiling
+- pattern: '\bsns\.distplot\b|\bsns\.set\(\)'
+  reason: deprecated seaborn API
+  use: sns.histplot / sns.displot, sns.set_theme
+- pattern: '\bnp\.(float|int|bool|object)\b'
+  reason: NumPy aliases removed in NumPy 1.24
+  use: built-in float/int/bool
+- pattern: '\bfrom collections import (Mapping|Iterable|Callable)\b'
+  reason: removed in Python 3.10
+  use: collections.abc
+- pattern: '\bpython ?2(\.\d+)?\b|\bpython ?3\.[0-7]\b'
+  reason: unsupported Python version
+  use: a currently supported Python 3 version

@@ -1,0 +1,3 @@
+- Judge each checklist item with evidence (cell/section); no evidence means fail.
+- Prefer concrete, minimal fixes that edit cells without changing section order or ids.
+- Re-check that fixes keep the notebook runnable top-to-bottom and the dataset read-only.

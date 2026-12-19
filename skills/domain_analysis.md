@@ -1,0 +1,4 @@
+- Treat the problem document and the dataset as the only sources of truth; quote their wording.
+- Separate what is stated from what you infer; record conflicts and gaps explicitly instead of resolving them silently.
+- Identify the unit of analysis, the target/KPI, join keys between files, time coverage, class balance, and data-quality risks (nulls, duplicates, leakage candidates).
+- Derive learner-facing implications: depth, jargon level, pacing, and prerequisite knowledge from the learner profile.

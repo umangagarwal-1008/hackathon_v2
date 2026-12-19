@@ -1,0 +1,5 @@
+- Teach, do not just compute: a markdown "why" before each code cell, a "what to notice" after key outputs.
+- Small single-purpose cells, deterministic (seeds), fast; print exactly the outputs the plan promises.
+- Load data only through DATA_DIR (env var); never hard-code absolute paths; never write into DATA_DIR - write to outputs/.
+- Plots: title, axis labels, units, readable ticks; one message per plot. No leakage; split before fitting transforms.
+- Never state result numbers in prose that the code does not print; observations are added after execution.

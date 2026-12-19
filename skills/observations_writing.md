@@ -1,0 +1,4 @@
+- Ground every statement in the printed outputs; cite the actual numbers; never invent values or describe plots beyond what the code supports.
+- Structure per section: what the output shows, why it matters for the business objective, one watch-out.
+- Recommendations: prioritised, specific, tied to evidence in named sections, with impact, risk/limitation and a next step or monitoring idea.
+- Write for business stakeholders and the stated learner profile; end by linking back to the original objective.

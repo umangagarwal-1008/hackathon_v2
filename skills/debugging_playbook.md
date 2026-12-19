@@ -1,0 +1,5 @@
+- Read the traceback bottom-up; fix the root cause, not the symptom. Never delete functionality to silence an error.
+- Check the data profile before changing code: wrong column names, dtypes, NaNs and missing files are the usual causes.
+- Missing package -> requirements_add; syntax/import -> fix the file; timeout -> reduce data/iterations deterministically.
+- Never repeat a fix listed in the history; if a previous fix failed, change approach.
+- Never write into the dataset; keep section_ids and DATA_DIR usage intact.

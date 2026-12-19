@@ -1,0 +1,4 @@
+- Callouts add what the notebook does not say: an analogy, the industry link, a predict-then-run question, what to emphasise while a cell runs, and the transition.
+- Map each row to learning outcomes and keep timings realistic for a live session.
+- Anticipate stuck points (errors, misconceptions) and give the mentor the exact fix or probing question.
+- Match vocabulary and depth to the learner profile; never promise result numbers the code does not produce.

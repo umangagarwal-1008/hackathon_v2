@@ -1,0 +1,5 @@
+- One responsibility per module: config, data_loader, preprocessing, features, model/analysis, evaluate, visualize; main.py only orchestrates.
+- Type hints, docstrings, no notebook magics, no global side effects at import time.
+- Paths via config (DATA_DIR env, outputs/ folder); deterministic seeds; main.py exits 0 and prints key metrics.
+- Tests: fast pytest checks on preprocessing and one end-to-end smoke test on a sample.
+- requirements.txt lists only packages actually imported.
